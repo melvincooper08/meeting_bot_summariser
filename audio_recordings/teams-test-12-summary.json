@@ -1,0 +1,41 @@
+{
+    "meeting_id": "teams-test-12",
+    "summary": "No summary text found.",
+    "full_response": {
+        "success": true,
+        "data": {
+            "uploadId": "9393c61f-0f26-4bf2-b53b-afbbdec557dc",
+            "trial": false,
+            "status": "waiting",
+            "url": "https://storage.googleapis.com/uploads-fp-asia-staging/b527f0df-ed4e-40ed-b361-421fa876640c/9393c61f-0f26-4bf2-b53b-afbbdec557dc?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=fp-prod@fastpix-vms.iam.gserviceaccount.com/20260327/auto/storage/goog4_request&X-Goog-Date=20260327T120133Z&X-Goog-Expires=14400&X-Goog-SignedHeaders=host;x-goog-resumable&X-Goog-Signature=492e1d54d7b4fdee72a4325cfa6341176ef9f4b8d6c58833e233ba3fdbef490db9256117e8701d2aae00b6c136e293db643b32560660f3ed37dcef006804bda19b103bd0077927a1df345688be6a5dfcc88d122e376a9f8edc9d481d5068e0261ffda150a4aa829ec96e6de3ac369358cb6039518ee21282543e8717d020d56d95c13934e08be433bf40a5f7abab3502beaa720199bee501af67f4063501dd3530d8ba1aaab84d880dfd4a45ec3f62f6495ed0d33750923cff379f9ef22b384169ab377f0fd7468450ac744b77c14bda8becd2aaa1751522e6b122e9a044c0f2a511d72abfa3321a7d5a77b02d08305464aaf409458225f03ff1cfa8ede10c61&upload_id=AMNfjG14ct_ZdYybWubeJAY94X33cqaW-k3-BeCT4_XxsKrAS6sVlNbVCZ94_OPkl-JGUSWfbEquqsjhT4qEMTb8G0cxQyUWZOqjdGeyvxsCCL0",
+            "timeout": 14400,
+            "corsOrigin": "*",
+            "pushMediaSettings": {
+                "playbackIds": [
+                    {
+                        "accessPolicy": "public",
+                        "accessRestrictions": {
+                            "domains": {
+                                "defaultPolicy": "allow",
+                                "allow": [],
+                                "deny": []
+                            },
+                            "userAgents": {
+                                "defaultPolicy": "allow",
+                                "allow": [],
+                                "deny": []
+                            }
+                        }
+                    }
+                ],
+                "mediaQuality": "pro",
+                "summary": {
+                    "generate": true,
+                    "summaryLength": 120
+                },
+                "sourceAccess": false,
+                "optimizeAudio": false
+            }
+        }
+    }
+}
